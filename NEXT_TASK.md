@@ -2,7 +2,7 @@
 
 Rules are approved in `docs/game-specs/block-puzzle.md`. Steps are tracked in
 `docs/plans/2026-12-27-block-puzzle.md`: each is verified and committed before the
-next. Next: step 4, storage.
+next. Next: step 5, the play screen.
 
 # Latest update — Tetris desktop board balance (2026-09-25)
 

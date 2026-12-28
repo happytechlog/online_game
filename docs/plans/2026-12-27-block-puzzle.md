@@ -11,7 +11,7 @@ verified, committed, and followed by the next step without waiting for review.
 1. At least one piece in each new tray fits the board.
 2. [Complete] Pieces cannot be rotated.
 3. [Complete] A combo ends after three placements in a row without a clear.
-4. There is no undo.
+4. [Complete] There is no undo.
 5. One unfinished game is saved and restored on return.
 
 ## Implementation sequence
