@@ -108,3 +108,7 @@
 }
 
 .block-puzzle-overlay p, .block-puzzle-status, .block-puzzle-keyboard-hint { word-break: keep-all; }
+
+@media (max-width: 350px) {
+  .block-puzzle-slot { --piece-cell: 14px; }
+}

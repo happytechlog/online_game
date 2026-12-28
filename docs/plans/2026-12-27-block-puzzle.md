@@ -9,26 +9,26 @@ verified, committed, and followed by the next step without waiting for review.
 ## Confirmed decisions
 
 1. At least one piece in each new tray fits the board.
-2. [Complete] Pieces cannot be rotated.
-3. [Complete] A combo ends after three placements in a row without a clear.
-4. [Complete] There is no undo.
-5. [Complete] One unfinished game is saved and restored on return.
+2. Pieces cannot be rotated.
+3. A combo ends after three placements in a row without a clear.
+4. There is no undo.
+5. One unfinished game is saved and restored on return.
 
 ## Implementation sequence
 
 1. [Complete] Confirm the open decisions and write `docs/game-specs/block-puzzle.md`.
-2. Build the pure engine in `src/features/block-puzzle/engine/`: board, piece
+2. [Complete] Build the pure engine in `src/features/block-puzzle/engine/`: board, piece
    catalog, placement checks, simultaneous clears, scoring, combo, seeded tray
    generation, and game over. State is serializable, including the random state.
-3. Add deterministic engine tests, and tune family weights with seeded simulated
+3. [Complete] Add deterministic engine tests, and tune family weights with seeded simulated
    games.
-4. Add versioned, validated storage: best score at
+4. [Complete] Add versioned, validated storage: best score at
    `online-games:block-puzzle:best:v1` and the active game at
    `online-games:block-puzzle:save:v1`. Test malformed data and quota failures.
-5. Build the responsive play screen with drag, tap, and keyboard input, bilingual
+5. [Complete] Build the responsive play screen with drag, tap, and keyboard input, bilingual
    copy, and the guide. Register the id in `src/config/games.ts`,
    `src/storage/recent-games.ts`, and `app/sitemap.ts`, and add a thumbnail.
-6. Review accessibility and mobile behavior in a browser.
+6. [Complete] Review accessibility and mobile behavior in a browser.
 7. Run test, lint, typecheck, and build; update `NEXT_TASK.md`.
 
 ## Acceptance criteria
