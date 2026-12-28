@@ -1,3 +1,9 @@
+# Latest update — Block puzzle in progress (2026-12-27)
+
+Rules are approved in `docs/game-specs/block-puzzle.md`. Steps are tracked in
+`docs/plans/2026-12-27-block-puzzle.md`: each is verified and committed before the
+next. Next: step 2, the pure engine.
+
 # Latest update — Tetris desktop board balance (2026-09-25)
 
 After review showed the first 280px desktop cap made the board too small,

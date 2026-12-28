@@ -194,3 +194,19 @@ back, lock delay, gravity progression, hold restrictions, and top-out rules
 explicit in `docs/game-specs/tetris.md`. Gravity caps at level 15 while the
 score level continues to rise. Inputs apply synchronously to the active piece
 without a pre-spawn rotation buffer.
+
+## 2026-12-27 — Block puzzle: deterministic trays with one guaranteed piece
+
+### Decision
+
+Add `block-puzzle` as a browser-only game under `src/features/block-puzzle/` with a
+pure engine. Trays come from a seeded generator whose state is part of the game
+state. Each new tray has at least one piece that fits. Rotation and undo are left
+out. One unfinished game and the best score are stored locally.
+
+### Consequences
+
+- A saved game continues with the same future trays, so reloading cannot reroll.
+- A game never ends at the moment of dealing, only through the player's placements.
+- Changing piece weights or ids can change or invalidate saved games; ids are part
+  of the storage schema.
