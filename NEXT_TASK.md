@@ -8,8 +8,9 @@ tuning are in `docs/plans/2026-12-27-block-puzzle.md`.
 Headless Edge checks covered emulated touch, mouse, and keyboard play, reload,
 game over, reduced motion, Korean and English, and widths from 320px to 1280px.
 All 193 automated tests, lint, typecheck, and the production build passed. It has
-not been tried on a physical phone or with a screen reader. The home hero still
-features the previous games. Nothing has been pushed or deployed.
+not been tried on a physical phone or with a screen reader. The home hero now
+shows Block Puzzle, Geo Benchmark, and Tetris, the three newest games, and its
+play button opens Block Puzzle. Nothing has been pushed or deployed.
 
 # Latest update — Tetris desktop board balance (2026-09-25)
 
