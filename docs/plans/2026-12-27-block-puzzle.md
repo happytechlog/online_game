@@ -12,7 +12,7 @@ verified, committed, and followed by the next step without waiting for review.
 2. [Complete] Pieces cannot be rotated.
 3. [Complete] A combo ends after three placements in a row without a clear.
 4. [Complete] There is no undo.
-5. One unfinished game is saved and restored on return.
+5. [Complete] One unfinished game is saved and restored on return.
 
 ## Implementation sequence
 
