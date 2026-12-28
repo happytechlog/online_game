@@ -1,7 +1,7 @@
 export type GameStatus = "available" | "coming-soon";
 
 export interface GameCatalogItem {
-  id: "othello" | "2048" | "sudoku" | "minesweeper" | "geo-benchmark" | "tetris";
+  id: "othello" | "2048" | "sudoku" | "minesweeper" | "geo-benchmark" | "tetris" | "block-puzzle";
   href: string;
   status: GameStatus;
   accent: string;
@@ -54,6 +54,20 @@ export const games: readonly GameCatalogItem[] = [
       en: "A classic arcade puzzle of stacking blocks and clearing lines",
     },
     category: { ko: "퍼즐 · 아케이드", en: "Puzzle · Arcade" },
+  },
+  {
+    id: "block-puzzle",
+    href: "/games/block-puzzle",
+    status: "available",
+    accent: "violet",
+    icon: "▚",
+    thumbnail: "/images/game-thumbnails/block-puzzle.svg",
+    title: { ko: "블록 퍼즐", en: "Block Puzzle" },
+    description: {
+      ko: "블록을 놓아 가로줄과 세로줄을 지우는 공간 퍼즐",
+      en: "Place pieces to clear rows and columns",
+    },
+    category: { ko: "퍼즐 · 공간", en: "Puzzle · Spatial" },
   },
   {
     id: "sudoku",

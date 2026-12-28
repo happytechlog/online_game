@@ -21,6 +21,7 @@ const GAME_IDS = new Set<GameId>([
   "sudoku",
   "minesweeper",
   "tetris",
+  "block-puzzle",
 ]);
 
 export function isRecentGames(value: unknown): value is RecentGames {

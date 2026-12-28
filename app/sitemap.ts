@@ -35,5 +35,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: `${siteConfig.url}/games/block-puzzle`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
   ];
 }
