@@ -45,7 +45,7 @@ deterministic positions rather than timing assumptions.
 
 Use short Conventional Commit subjects such as `feat(othello): add legal move
 search`. Pull requests should describe player-visible changes, link issues,
-list verification commands, and include screenshots for UI changes. Call out
+and list verification commands. Call out
 storage schema, accessibility, dependency, and SEO changes.
 
 ## Security & Persistence
