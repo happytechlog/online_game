@@ -9,8 +9,8 @@ verified, committed, and followed by the next step without waiting for review.
 ## Confirmed decisions
 
 1. At least one piece in each new tray fits the board.
-2. Pieces cannot be rotated.
-3. A combo ends after three placements in a row without a clear.
+2. [Complete] Pieces cannot be rotated.
+3. [Complete] A combo ends after three placements in a row without a clear.
 4. There is no undo.
 5. One unfinished game is saved and restored on return.
 
@@ -47,3 +47,10 @@ verified, committed, and followed by the next step without waiting for review.
   misses the 44px target, so drag must be forgiving and snap to the nearest valid
   position.
 - **Similarity to Tetris:** use a distinct visual style and thumbnail.
+
+## Difficulty tuning (step 3)
+
+Median placements over 60 seeded games with the final weights: 11 for random play,
+50 for a player looking one placement ahead, and 135 for one planning a whole tray.
+The first weights gave the one-ahead player only about 24, so long lines, S/Z, large
+corners, and 3×3 squares were made slightly rarer.

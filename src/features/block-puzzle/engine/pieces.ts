@@ -12,7 +12,7 @@ const FAMILY_DEFINITIONS: readonly FamilyDefinition[] = [
   { family: "line2", weight: 4, shapes: ["##", "#/#"] },
   { family: "line3", weight: 6, shapes: ["###", "#/#/#"] },
   { family: "line4", weight: 6, shapes: ["####", "#/#/#/#"] },
-  { family: "line5", weight: 4, shapes: ["#####", "#/#/#/#/#"] },
+  { family: "line5", weight: 3, shapes: ["#####", "#/#/#/#/#"] },
   { family: "corner3", weight: 6, shapes: ["##/#.", "##/.#", "#./##", ".#/##"] },
   { family: "square2", weight: 6, shapes: ["##/##"] },
   {
@@ -36,16 +36,16 @@ const FAMILY_DEFINITIONS: readonly FamilyDefinition[] = [
   },
   {
     family: "s4",
-    weight: 5,
+    weight: 4,
     shapes: [".##/##.", "##./.##", "#./##/.#", ".#/##/#."],
   },
   {
     family: "corner5",
-    weight: 4,
+    weight: 3,
     shapes: ["###/#../#..", "###/..#/..#", "#../#../###", "..#/..#/###"],
   },
   { family: "rect6", weight: 4, shapes: ["###/###", "##/##/##"] },
-  { family: "square3", weight: 3, shapes: ["###/###/###"] },
+  { family: "square3", weight: 2, shapes: ["###/###/###"] },
 ];
 
 function parsePiece(family: PieceFamily, shape: string, index: number): Piece {
