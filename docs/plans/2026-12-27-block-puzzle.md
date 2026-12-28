@@ -29,7 +29,7 @@ verified, committed, and followed by the next step without waiting for review.
    copy, and the guide. Register the id in `src/config/games.ts`,
    `src/storage/recent-games.ts`, and `app/sitemap.ts`, and add a thumbnail.
 6. [Complete] Review accessibility and mobile behavior in a browser.
-7. Run test, lint, typecheck, and build; update `NEXT_TASK.md`.
+7. [Complete] Run test, lint, typecheck, and build; update `NEXT_TASK.md`.
 
 ## Acceptance criteria
 

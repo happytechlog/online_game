@@ -1,8 +1,15 @@
-# Latest update — Block puzzle in progress (2026-12-27)
+# Latest update — Block puzzle (2026-12-27)
 
-Rules are approved in `docs/game-specs/block-puzzle.md`. Steps are tracked in
-`docs/plans/2026-12-27-block-puzzle.md`: each is verified and committed before the
-next. Next: step 7, the final checks.
+Added the bilingual 8×8 block puzzle at `/games/block-puzzle` with drag, tap, and
+keyboard input, combo scoring, a saved unfinished game, and a best score. Rules
+are in `docs/game-specs/block-puzzle.md`; the completed plan and difficulty
+tuning are in `docs/plans/2026-12-27-block-puzzle.md`.
+
+Headless Edge checks covered emulated touch, mouse, and keyboard play, reload,
+game over, reduced motion, Korean and English, and widths from 320px to 1280px.
+All 193 automated tests, lint, typecheck, and the production build passed. It has
+not been tried on a physical phone or with a screen reader. The home hero still
+features the previous games. Nothing has been pushed or deployed.
 
 # Latest update — Tetris desktop board balance (2026-09-25)
 
