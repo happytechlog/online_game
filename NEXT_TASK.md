@@ -6,9 +6,9 @@ frontier and anchored edge discs, exact endgame solving from 16 empty cells, and
 a 1.5 second budget (was depth 5 and 0.9 seconds). Beginner and intermediate are
 unchanged. Against the previous advanced AI it won all 16 games from 8 seeded
 openings with both colors (average margin about 45 discs, median depth 9). All
-215 tests, lint, typecheck, and the build passed, and three moves were played in
+216 tests, lint, typecheck, and the build passed, and three moves were played in
 a local browser. Not measured on a phone, where the search will be shallower.
-In pull request #3; not merged or deployed.
+Delivered in pull request #3.
 
 # Latest update — Lane runner (2026-12-28)
 

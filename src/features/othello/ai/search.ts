@@ -159,6 +159,8 @@ function evaluate(cells: Int8Array, side: number): number {
 
   const own = countMoves(cells, side);
   const other = countMoves(cells, -side);
+  // Neither side can move: the game is over, however many cells are empty.
+  if (own + other === 0) return finalScore(cells, side);
   const relativeMobility =
     own + other === 0 ? 0 : (40 * (own - other)) / (own + other);
   const anchored = countAnchored(cells, side) - countAnchored(cells, -side);

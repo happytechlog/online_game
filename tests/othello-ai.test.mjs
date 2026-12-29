@@ -134,3 +134,16 @@ test("advanced AI is deterministic and leaves the board unchanged", () => {
   assert.deepEqual(findAdvancedMove(board, currentPlayer, options), first);
   assert.deepEqual(board, snapshot);
 });
+
+test("advanced AI sees a game-ending wipeout at its search horizon", () => {
+  const board = Array(CELL_COUNT).fill(null);
+  for (const index of [29, 35, 44]) board[index] = "black";
+  for (const index of [36, 43]) board[index] = "white";
+
+  const result = findAdvancedMove(board, "black", {
+    maxDepth: 1,
+    timeLimitMs: 60_000,
+  });
+
+  assert.equal(result.move, 50);
+});
