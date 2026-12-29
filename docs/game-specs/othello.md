@@ -34,9 +34,13 @@ possible.
 - Beginner selects a random legal move.
 - Intermediate evaluates corners, edges, empty-corner adjacency, both players'
   mobility, and phase-sensitive disc counts.
-- Advanced uses depth-limited minimax with alpha-beta pruning, phase-aware
-  evaluation, deeper endgame search, and a computation deadline in a Web
-  Worker. Timeout or failure returns a safe legal fallback.
+- Advanced uses iterative-deepening minimax with alpha-beta pruning and a
+  per-move transposition table in a Web Worker, up to depth 12 within 1.5
+  seconds. Its own evaluation weighs corners, squares beside empty corners,
+  mobility, frontier discs, and edge discs anchored to a corner. From 16 empty
+  cells it tries to solve the rest of the game exactly. On timeout it keeps the
+  best move of the last completed depth; timeout or failure always returns a
+  safe legal move. Search depth therefore depends on device speed.
 
 ## Persistence
 
