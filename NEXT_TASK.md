@@ -1,3 +1,19 @@
+# Latest update — Lane runner (2026-12-28)
+
+Added the bilingual 3D lane runner 도시 러너 / City Runner at `/games/lane-runner`:
+a seeded fixed-step engine, a Three.js city street loaded only by this game, keyboard,
+swipe, and optional on-screen buttons, pause, low graphics mode, a best score, and a
+guide. It is in the catalog, recent games, and sitemap. Rules are in
+`docs/game-specs/lane-runner.md`; the plan and difficulty tuning are in
+`docs/plans/2026-12-28-lane-runner.md`.
+
+Headless Chrome checks covered keyboard and emulated touch play, crash and restart,
+pause, a hidden tab, WebGL loss and absence, reduced motion, low graphics, Korean and
+English, damaged saved data, and widths from 320px to 1280px. All 213 automated tests,
+lint, typecheck, and the production build passed. It has not been tried on a physical
+phone or with a screen reader. The home hero still features Block Puzzle. Nothing has
+been pushed or deployed.
+
 # Latest update — Block puzzle (2026-12-27)
 
 Added the bilingual 8×8 block puzzle at `/games/block-puzzle` with drag, tap, and
