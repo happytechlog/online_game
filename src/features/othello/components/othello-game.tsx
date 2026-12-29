@@ -212,7 +212,7 @@ export function OthelloGame() {
         id: requestId,
         board: state.board,
         player: state.currentPlayer,
-        options: { maxDepth: 5, timeLimitMs: 900 },
+        options: { maxDepth: 12, timeLimitMs: 1_500 },
       });
     } else {
       timer = window.setTimeout(() => {

@@ -1,3 +1,15 @@
+# Latest update — Stronger Othello advanced AI (2026-12-28)
+
+The advanced level now has its own search (`ai/search.ts`): make/unmake on a
+typed board, iterative deepening with a transposition table, an evaluation with
+frontier and anchored edge discs, exact endgame solving from 16 empty cells, and
+a 1.5 second budget (was depth 5 and 0.9 seconds). Beginner and intermediate are
+unchanged. Against the previous advanced AI it won all 16 games from 8 seeded
+openings with both colors (average margin about 45 discs, median depth 9). All
+215 tests, lint, typecheck, and the build passed, and three moves were played in
+a local browser. Not measured on a phone, where the search will be shallower.
+Changes are not committed or deployed.
+
 # Latest update — Lane runner (2026-12-28)
 
 Added the bilingual 3D lane runner 도시 러너 / City Runner at `/games/lane-runner`:
