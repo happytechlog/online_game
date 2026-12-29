@@ -65,9 +65,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .board-glow { background: radial-gradient(circle, #b8e8da 0, #e0f3e8 46%, transparent 72%); inset: -20%; position: absolute; }
 .hero-art-card { background-color: #dceef0; background-position: center; background-repeat: no-repeat; background-size: cover; border: 7px solid white; border-radius: 22px; box-shadow: 0 24px 55px rgba(21, 68, 47, 0.2); overflow: hidden; position: absolute; }
 .hero-art-card span { background: rgba(255, 255, 255, 0.94); border-radius: 999px; bottom: 12px; color: #174d37; font-size: 0.78rem; font-weight: 850; left: 12px; padding: 7px 12px; position: absolute; }
-.hero-art-block-puzzle { background-image: url("/images/game-thumbnails/block-puzzle.svg"); height: 58%; left: 10%; top: 17%; transform: rotate(-7deg); width: 80%; }
-.hero-art-card.hero-art-block-puzzle span { left: auto; right: 12px; }
-.hero-art-geo { background-image: url("/images/game-thumbnails/geo-benchmark.svg"); height: 38%; right: -1%; top: 1%; transform: rotate(9deg); width: 56%; }
+.hero-art-lane-runner { background-image: url("/images/game-thumbnails/lane-runner.svg"); height: 58%; left: 10%; top: 17%; transform: rotate(-7deg); width: 80%; }
+.hero-art-card.hero-art-lane-runner span { left: auto; right: 12px; }
+.hero-art-block-puzzle { background-image: url("/images/game-thumbnails/block-puzzle.svg"); height: 38%; right: -1%; top: 1%; transform: rotate(9deg); width: 56%; }
 .hero-art-tetris { background-image: url("/images/game-thumbnails/tetris.svg"); bottom: 2%; height: 38%; left: -2%; transform: rotate(6deg); width: 56%; }
 .placeholder-board i { aspect-ratio: 1; background: #17211c; border-radius: 50%; box-shadow: inset -5px -7px 10px rgba(255, 255, 255, 0.07); display: block; width: 88%; }
 .placeholder-board i.white { background: #f8faf5; box-shadow: inset -5px -7px 10px rgba(22, 55, 38, 0.15); }

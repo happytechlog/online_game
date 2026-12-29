@@ -210,3 +210,18 @@ out. One unfinished game and the best score are stored locally.
 - A game never ends at the moment of dealing, only through the player's placements.
 - Changing piece weights or ids can change or invalidate saved games; ids are part
   of the storage schema.
+
+## 2026-12-28 — Lane runner: Three.js for one game only
+
+### Decision
+
+Add Three.js, pinned to an exact version, to draw `lane-runner`. Import it only from
+`src/features/lane-runner/render/`, which the game loads dynamically in the browser.
+Rules stay in a pure fixed-step engine that never imports it. Models are built in
+code, so no 3D assets are downloaded.
+
+### Consequences
+
+- Other pages do not download the library.
+- Rules, generation, and collisions are tested in Node without a graphics context.
+- The game needs WebGL and must explain itself when WebGL is missing or lost.

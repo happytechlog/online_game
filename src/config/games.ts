@@ -1,7 +1,7 @@
 export type GameStatus = "available" | "coming-soon";
 
 export interface GameCatalogItem {
-  id: "othello" | "2048" | "sudoku" | "minesweeper" | "geo-benchmark" | "tetris" | "block-puzzle";
+  id: "othello" | "2048" | "sudoku" | "minesweeper" | "geo-benchmark" | "tetris" | "block-puzzle" | "lane-runner";
   href: string;
   status: GameStatus;
   accent: string;
@@ -68,6 +68,20 @@ export const games: readonly GameCatalogItem[] = [
       en: "Place pieces to clear rows and columns",
     },
     category: { ko: "퍼즐 · 공간", en: "Puzzle · Spatial" },
+  },
+  {
+    id: "lane-runner",
+    href: "/games/lane-runner",
+    status: "available",
+    accent: "amber",
+    icon: "»",
+    thumbnail: "/images/game-thumbnails/lane-runner.svg",
+    title: { ko: "도시 러너", en: "City Runner" },
+    description: {
+      ko: "차선을 바꾸고 뛰고 숙이며 도시를 달리는 3D 러너",
+      en: "A 3D city run of lane changes, jumps, and slides",
+    },
+    category: { ko: "액션 · 3D", en: "Action · 3D" },
   },
   {
     id: "sudoku",

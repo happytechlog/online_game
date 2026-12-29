@@ -1,0 +1,51 @@
+.lane-runner-page { background: linear-gradient(180deg, #ffe9b8 0, #fbfcf8 620px); }
+.lane-runner-heading { max-width: 1040px; padding-top: 14px; }
+.lane-runner-heading .back-link { margin-bottom: 0; width: fit-content; }
+.lane-runner-heading h1 { color: #1c2742; font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 880; letter-spacing: -0.06em; line-height: 1.1; margin: 0; }
+.lane-runner-heading > p { color: #56607a; line-height: 1.5; margin: 6px 0 0; }
+
+.lane-runner-layout { display: grid; gap: 12px; max-width: 1040px; padding-block: 16px 72px; }
+.lane-runner-stage { background: #7fb2e0; border-radius: 18px; box-shadow: 0 22px 50px rgba(28, 39, 66, 0.2); height: min(620px, 100dvh - 246px - var(--runner-buttons, 0px)); isolation: isolate; min-height: 340px; overflow: hidden; position: relative; }
+.lane-runner-layout[data-buttons="true"] { --runner-buttons: 76px; }
+.lane-runner-stage:focus { outline: none; }
+.lane-runner-stage:focus-visible { outline: 3px solid #2458c9; outline-offset: 3px; }
+.lane-runner-stage canvas { display: block; height: 100%; touch-action: none; user-select: none; width: 100%; }
+
+.lane-runner-hud { display: flex; gap: 8px; left: 12px; margin: 0; pointer-events: none; position: absolute; top: 12px; }
+.lane-runner-hud > div { background: rgba(28, 39, 66, 0.86); border-radius: 12px; color: white; min-width: 74px; padding: 6px 12px; }
+.lane-runner-hud dt { color: #dbe3f5; font-size: 0.7rem; font-weight: 750; }
+.lane-runner-hud dd { font-size: 1.25rem; font-variant-numeric: tabular-nums; font-weight: 850; line-height: 1.2; margin: 0; }
+
+.lane-runner-page button { background: #ffc62e; border: 0; border-radius: 12px; color: #1c2742; cursor: pointer; font-weight: 850; min-height: 48px; min-width: 48px; }
+.lane-runner-page button:focus-visible { outline: 3px solid #2458c9; outline-offset: 3px; }
+.lane-runner-stage button:focus-visible { outline-color: white; }
+.lane-runner-page .lane-runner-pause { background: rgba(28, 39, 66, 0.86); display: grid; place-items: center; position: absolute; right: 12px; top: 12px; }
+.lane-runner-pause span { border-inline: 5px solid white; height: 18px; width: 16px; }
+
+.lane-runner-count { align-items: center; color: white; display: flex; font-size: 6rem; font-weight: 900; inset: 0; justify-content: center; margin: 0; pointer-events: none; position: absolute; text-shadow: 0 4px 0 #1c2742, 0 0 24px rgba(28, 39, 66, 0.7); }
+.lane-runner-loading { color: #1c2742; font-weight: 750; inset: 45% 16px auto; margin: 0; position: absolute; text-align: center; }
+
+.lane-runner-overlay { align-items: center; background: rgba(28, 39, 66, 0.78); color: white; display: flex; flex-direction: column; gap: 18px; inset: 0; justify-content: center; padding: 24px; position: absolute; text-align: center; }
+.lane-runner-overlay h2 { font-size: 1.9rem; font-weight: 880; letter-spacing: -0.04em; margin: 0 0 8px; }
+.lane-runner-overlay strong { color: #ffd766; display: block; font-size: 1.5rem; margin-bottom: 8px; }
+.lane-runner-overlay p { line-height: 1.6; margin: 0; max-width: 380px; }
+.lane-runner-overlay .lane-runner-record { background: #ffd766; border-radius: 999px; color: #1c2742; font-weight: 850; margin: 0 auto 10px; padding: 2px 16px; width: fit-content; }
+.lane-runner-overlay button { min-width: 180px; padding: 10px 24px; }
+
+.lane-runner-buttons { display: grid; gap: 10px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.lane-runner-page .lane-runner-buttons button { font-size: 1.6rem; min-height: 64px; touch-action: manipulation; user-select: none; }
+.lane-runner-buttons button:active { background: #f0ae00; }
+
+.lane-runner-settings { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.lane-runner-settings label { align-items: center; color: #1c2742; cursor: pointer; display: flex; font-size: 0.9rem; font-weight: 700; gap: 9px; min-height: 44px; }
+.lane-runner-settings input { accent-color: #2458c9; height: 20px; width: 20px; }
+.lane-runner-hint { color: #56607a; font-size: 0.88rem; line-height: 1.6; margin: 0; }
+
+.lane-runner-guide { background: white; border-top: 1px solid var(--line); }
+.lane-runner-guide h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -0.055em; line-height: 1.1; margin: -8px 0 24px; }
+.lane-runner-overlay p, .lane-runner-hint { word-break: keep-all; }
+
+@media (max-width: 640px) {
+  .lane-runner-layout { padding-inline: 12px; }
+  .lane-runner-stage { height: min(600px, 100dvh - 240px - var(--runner-buttons, 0px)); }
+}
