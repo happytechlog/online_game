@@ -8,7 +8,7 @@ unchanged. Against the previous advanced AI it won all 16 games from 8 seeded
 openings with both colors (average margin about 45 discs, median depth 9). All
 215 tests, lint, typecheck, and the build passed, and three moves were played in
 a local browser. Not measured on a phone, where the search will be shallower.
-Changes are not committed or deployed.
+In pull request #3; not merged or deployed.
 
 # Latest update — Lane runner (2026-12-28)
 
