@@ -41,7 +41,7 @@ export function HomePage() {
           </h1>
           <p>{t("heroBody")}</p>
           <div className="hero-actions">
-            <Link className="button button-primary" href="/games/block-puzzle">
+            <Link className="button button-primary" href="/games/lane-runner">
               {t("playNow")} <span aria-hidden="true">→</span>
             </Link>
             <Link className="button button-secondary" href="/games">
@@ -51,11 +51,11 @@ export function HomePage() {
         </div>
         <div className="hero-board" aria-hidden="true">
           <div className="board-glow" />
+          <div className="hero-art-card hero-art-lane-runner">
+            <span>{games.find((game) => game.id === "lane-runner")?.title[language]}</span>
+          </div>
           <div className="hero-art-card hero-art-block-puzzle">
             <span>{games.find((game) => game.id === "block-puzzle")?.title[language]}</span>
-          </div>
-          <div className="hero-art-card hero-art-geo">
-            <span>{games.find((game) => game.id === "geo-benchmark")?.title[language]}</span>
           </div>
           <div className="hero-art-card hero-art-tetris">
             <span>{games.find((game) => game.id === "tetris")?.title[language]}</span>

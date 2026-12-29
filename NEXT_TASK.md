@@ -11,8 +11,9 @@ Headless Chrome checks covered keyboard and emulated touch play, crash and resta
 pause, a hidden tab, WebGL loss and absence, reduced motion, low graphics, Korean and
 English, damaged saved data, and widths from 320px to 1280px. All 213 automated tests,
 lint, typecheck, and the production build passed. It has not been tried on a physical
-phone or with a screen reader. The home hero still features Block Puzzle. Nothing has
-been pushed or deployed.
+phone or with a screen reader. The home hero now shows City Runner, Block Puzzle, and
+Tetris, the three newest games, and its play button opens City Runner. Nothing has
+been merged or deployed to production.
 
 # Latest update — Block puzzle (2026-12-27)
 
